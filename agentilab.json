@@ -1,0 +1,48 @@
+{
+  "id": "cerebras",
+  "name": "Cerebras",
+  "description": "Cerebras Inference is the fastest commercial LLM inference API, powered by the Wafer-Scale Engine (often ~2,000–3,000 tokens/sec). It is OpenAI-compatible: chat completions, text completions, and a model catalog (e.g. gpt-oss-120b, zai-glm-4.7, Llama and Qwen families), with tool calling, structured outputs, and reasoning models. Responses include a time_info performance block.",
+  "website": "https://www.cerebras.ai",
+  "docsUrl": "https://inference-docs.cerebras.ai",
+  "categories": [
+    "AI Model Providers",
+    "LLM Gateways"
+  ],
+  "tags": [
+    "llm",
+    "inference",
+    "openai-compatible",
+    "fast",
+    "wafer-scale",
+    "reasoning",
+    "tool-calling",
+    "cerebras",
+    "agents"
+  ],
+  "auth": "Bearer token (Authorization header). Get a key at https://cloud.cerebras.ai. Works with the OpenAI SDK by setting base_url to https://api.cerebras.ai/v1.",
+  "pricing": "Free tier plus pay-as-you-go (Developer) and Enterprise tiers; per-model rate limits (RPM/TPM/TPD). Cerebras Code subscriptions for coding workloads. Check current rates in the Cerebras console.",
+  "docs": {
+    "api": true,
+    "mcp": true,
+    "skill": true
+  },
+  "mcpTools": [
+    "cerebras_chat",
+    "cerebras_completions",
+    "cerebras_models",
+    "cerebras_request"
+  ],
+  "envVars": [
+    "CEREBRAS_API_KEY"
+  ],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-chat-completions.md",
+    "api-docs/02-api-reference/03-models.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/cerebras",
+  "logo": "/logos/providers/cerebras.png"
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cerebras": {
+      "command": "node",
+      "args": ["/absolute/path/to/server/dist/index.js"],
+      "env": {
+        "CEREBRAS_API_KEY": "YOUR_CEREBRAS_API_KEY",
+        "CEREBRAS_API_BASE_URL": "https://api.cerebras.ai/v1",
+        "CEREBRAS_TIMEOUT_MS": "60000",
+        "CEREBRAS_MAX_RETRIES": "3",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}
